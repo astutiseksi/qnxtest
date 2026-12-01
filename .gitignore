@@ -1,0 +1,4 @@
+image/output/
+image/**/output/
+runs/
+*.log
